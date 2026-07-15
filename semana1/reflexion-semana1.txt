@@ -1,0 +1,11 @@
+Reflexión:
+El uso responsable de la información y la participación ciudadana están estrechamente conectados 
+con la organización técnica mediante herramientas como Git. En internet, actuar como ciudadanos 
+digitales éticos implica verificar los datos antes de compartirlos para evitar la propagación de 
+noticias falsas. Esta misma rigurosidad y transparencia se traslada al desarrollo tecnológico cuando 
+utilizamos sistemas de control de versiones. Git nos permite estructurar nuestro trabajo de forma 
+clara, documentando cada paso mediante confirmaciones de cambios con un propósito definido. Al registrar 
+nuestro progreso de manera ordenada en GitHub, facilitamos la colaboración abierta y la transparencia 
+con la comunidad. De este modo, el trabajo técnico se convierte en una extensión de nuestra responsabilidad
+cívica y profesional en el ecosistema digital. Saber cómo documentar y publicar de manera limpia un 
+proyecto es clave para construir conocimiento colectivo de manera confiable. 
